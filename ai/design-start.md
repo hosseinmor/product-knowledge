@@ -29,6 +29,15 @@ For web work, use `shared/design-system/accessibility/router.md` to load the
 smallest sufficient accessibility subset. Use the owning live source for exact
 Figma or runtime facts.
 
+### Cando ATS Agent design exploration
+
+For Cando assistant/Agent design, review, conversation UI, visual identity,
+entry points, header, history, composer, or suggested prompts, additionally read
+[ATS Agent — Design Guidelines](../docs/design-exploration/cando/ats-agent-design-guidelines.md).
+It is a product-scoped design decision log outside the shared standards manifest,
+not canonical Product Knowledge or released Karbon guidance. Respect the status
+of each decision; do not promote proposals or infer product behavior from it.
+
 ## Process
 
 1. Summarize the user goal and source-backed product context.
