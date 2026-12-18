@@ -2,7 +2,7 @@
 
 **Scope:** Cando ATS design exploration  
 **Status:** Working design decision log (not a released Karbon standard)  
-**Updated:** 2026-12-17
+**Updated:** 2026-12-18
 
 ## Authority and retrieval
 
@@ -55,6 +55,18 @@ Prior exploration evidence (do not infer product capability):
 3. Confirm N02/N04 or a smaller appearance set; finalize reduced-motion and processing treatments.
 4. Complete header, prompts, composer and message contracts in their owning design work; verify actual product behavior and action availability from canonical Cando sources.
 5. Generalize only reviewed cross-product principles into Karbon or the Content System. Do not promote a product-specific identifier or tentative proposal into shared standards automatically.
+
+## Response content — 2026-12-18
+
+**Agreed design direction:** Default to prose; use structured UI only when it improves comprehension, comparison, navigation or action. Compose independent blocks inside the native Conversation Message content slot, without an enclosing response card. [Figma exploration](https://www.figma.com/design/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25845-7488).
+
+- Rich text: Body/SM, Heading/SM for section titles, Body/XS for supporting text; use actual Karbon styles. Block gap 12, heading-to-body gap 4.
+- Structured list: flat grouped rows, Label/SM titles and Body/XS descriptions; link names when navigable. Inline references use link/default. Typed inline icon reference is comparison-only.
+- Object results: compact neutral bordered card for independent results; flat list for many results. Card padding 8, radius 8, icon container 28, icon 16, title/description gap 0. Neutral foreground; whole card navigates, neutral hover and focus/default. [Card](https://www.figma.com/design/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25862-8396). Application links must target the relevant application, not merely candidate identity. Entity icon selection remains open.
+- Tables: choose by comparison intent, not breakpoint. Flat with row dividers, Label/XS header and Body/Compact/XS cells; internal horizontal overflow, RTL initial alignment, preserve identifier column when feasible. Sticky behavior and renderer support remain unvalidated.
+- Metrics: flat label/value summary. Chart: bordered neutral container, padding/radius 12, title, time range/unit, plot, legend if needed; interpretation outside. Chart system, data palette and interactions are out of scope; plot is illustrative.
+- Proposal: preserve distinct reviewable container; suggestions are not executed actions. No Magic foreground for ordinary content.
+- Mixed response specimens at 320 and 400: [Figma](https://www.figma.com/design/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25863-10021). No new Karbon master. Actual renderer, permissions, navigation, keyboard focus and overflow behavior require implementation validation. Final visual header recheck remains open.
 
 ## Maintenance
 
