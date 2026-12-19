@@ -55,3 +55,5 @@ Prototype entry: https://www.figma.com/proto/rROD8ctH9UfPGAMrRrOzHe/Karbon-Desig
 Automation four-panel composition visually inspected after refinement, at 400 × 1002 each. No shared master changes or publish.
 
 Results panel updated: existing two application cards have a single verdict Tag and separate execution sentence; expanded reason/criteria/score. Result panel and new specimen board visually inspected on 2026-12-19; links and interaction behavior not wired or verified.
+
+Settings panel 26021:19418 refined and visually inspected after hierarchy/spacing changes, 2026-12-19.
