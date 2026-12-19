@@ -1,5 +1,7 @@
 # ATS Agent — Design Guidelines
 
+**Continuation checkpoint (2026-12-19):** Start with [ATS Agent living exploration](ats-agent/README.md). Its newer decisions supersede older header and interaction directions below; retain this file for detailed identity and response-content reference.
+
 **Scope:** Cando ATS design exploration  
 **Status:** Working design decision log (not a released Karbon standard)  
 **Updated:** 2026-12-18
