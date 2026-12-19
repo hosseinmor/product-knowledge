@@ -1,0 +1,5 @@
+# Cando ATS Agent — living exploration
+Updated 2026-12-19. Owner-led working design, not released specification.
+Read this directory before continuing in any chat. Start with [work tracker](work-tracker.md), then [decisions](design-decisions.md), [specification](design-specification.md), [product evidence](product-evidence.md), [Figma map](figma-map.md).
+Existing [guidelines](../ats-agent-design-guidelines.md) retain identity artwork and response-content details; newer explicit decisions here supersede older header directions. Product authority: https://docs-cd.jvoffice.ir/ and approved requirements, not this exploration. Figma is visual evidence.
+Maintenance: after each approved decision or meaningful design change, update relevant files, record status and evidence, commit and merge documentation PR without repeated owner approval (owner authorized 2026-12-19). Do not merge unrelated changes or publish Karbon automatically. Distinguish Agreed, Working, Proposal, Open, Archived. Preserve unresolved issues. Re-read latest main when resuming; do not rely on chat memory. 
