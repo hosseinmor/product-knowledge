@@ -42,5 +42,13 @@ Node IDs below belong to Karbon file. Replace colon with hyphen in node-id links
 | Response failure / Retry | 26014:17274 |
 | Dashboard / Floating conversation | 26015:17241 |
 | Dashboard / Docked conversation | 26015:17594 |
+| Production design — 03 Execution (QA pending) | 26016:18754 |
+| Production design — 04 Automations (layout review) | 26021:19369 |
+| Operational list | 26021:19370 |
+| Settings | 26021:19418 |
+| Results | 26021:19522 |
+| History | 26021:19604 |
 Prototype entry: https://www.figma.com/proto/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25923-12863
 12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143. Production specimens use clones of this reference; original unchanged. Two-mode conversation composition visually inspected on 2026-12-19; 320 context clipping corrected and rechecked at 1×. Docked dashboard internal responsive layout is shared with Shell and remains an implementation QA item. Existing master components unchanged.
+
+Automation four-panel composition visually inspected after refinement, at 400 × 1002 each. No shared master changes or publish.
