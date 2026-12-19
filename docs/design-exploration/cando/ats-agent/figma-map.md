@@ -28,5 +28,9 @@ Node IDs below belong to Karbon file. Replace colon with hyphen in node-id links
 | Edge cases | 25915:11578 |
 | Integrated specimens | 25918:11618 |
 | Prototype | 25923:12746 |
+| Production design — 01 Shell | 25992:15796 |
+| Production Floating / First use | 25994:16143 |
+| Production Docked / First use | 25994:16362 |
+| Production Overlay / First use | 25996:17388 (Drawer instance 25996:17492, native Overlay variant 25764:635) |
 Prototype entry: https://www.figma.com/proto/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25923-12863
-12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143, no further work requested.
+12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143. Production specimens use clones of this reference; original unchanged. Three-mode composition screenshot inspected on 2026-12-19; docked dashboard internal responsive layout remains to be refined.
