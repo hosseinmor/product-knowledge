@@ -6,7 +6,7 @@ Node IDs below belong to Karbon file. Replace colon with hyphen in node-id links
 |---|---|
 | Drawer master | 25764:3858 |
 | Header master (A applied, 12 variants) | 25771:2318 |
-| F02 local asset | 25973:15075 |
+| F02 local asset (archived direction) | 25973:15075 |
 | A/B header comparison | 25969:14885 |
 | Full panel A/B | 25974:15011 |
 | Latest workspace and conversation picker | 25980:15687 |
@@ -31,6 +31,16 @@ Node IDs below belong to Karbon file. Replace colon with hyphen in node-id links
 | Production design — 01 Shell | 25992:15796 |
 | Production Floating / First use | 25994:16143 |
 | Production Docked / First use | 25994:16362 |
-| Production Overlay / First use | 25996:17388 (Drawer instance 25996:17492, native Overlay variant 25764:635) |
+| Overlay / First use (archived; not production) | 25996:17388 |
+| Launcher dashboard | 26008:17388 |
+| Launcher master | 26008:17492 |
+| Production design — 02 Conversation | 26014:16756 |
+| Text response | 26014:16757 |
+| Generating / Stop | 26014:16899 |
+| Structured response / 400 | 26014:16990 |
+| Structured response / 320 | 26014:17132 |
+| Response failure / Retry | 26014:17274 |
+| Dashboard / Floating conversation | 26015:17241 |
+| Dashboard / Docked conversation | 26015:17594 |
 Prototype entry: https://www.figma.com/proto/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25923-12863
-12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143. Production specimens use clones of this reference; original unchanged. Three-mode composition screenshot inspected on 2026-12-19; docked dashboard internal responsive layout remains to be refined.
+12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143. Production specimens use clones of this reference; original unchanged. Two-mode conversation composition visually inspected on 2026-12-19; 320 context clipping corrected and rechecked at 1×. Docked dashboard internal responsive layout is shared with Shell and remains an implementation QA item. Existing master components unchanged.
