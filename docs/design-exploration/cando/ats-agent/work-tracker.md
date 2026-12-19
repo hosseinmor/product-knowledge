@@ -5,6 +5,7 @@ Production Execution specimens exist (26016:18754; running footer QA pending). P
 Screening result cards redesigned in main panel 26021:19522; eight semantic-state specimens at 26032:19769. One verdict Tag, action outcome as text, application link separate from disclosure; reason, criteria and score shown expanded. Both compositions visually inspected. Await owner review, real link wiring and data mapping QA.
 ## Done / working
 Shell first use, launcher, conversation production specimens, earlier native menu/picker, confirmation, execution feedback, context D2, onboarding, automation list C, detail/results/history exploration, responsive/edge specimens and integrated prototype. Done means design specimens exist, not release-ready. F02 stays archived research.
+Settings panel 26021:19418 spacing and hierarchy refined; operational settings first, metadata last, native Karbon typography and secondary metadata; visual check passed at 400 × 1002.
 ## Next
 - Production Execution: QA running footer (confirmation actions must not remain enabled), verify status/draft behavior and other state specimens.
 - Production Automations and Creation: review refined layouts, verify lifecycle/overflow/preview and activation, application link wiring, result-card long content and missing-details cases, narrow/responsive behavior and default tab; no new exploration unless required.
