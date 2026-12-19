@@ -48,7 +48,10 @@ Node IDs below belong to Karbon file. Replace colon with hyphen in node-id links
 | Settings | 26021:19418 |
 | Results | 26021:19522 |
 | History | 26021:19604 |
+| Screening result card / eight execution states | 26032:19769 |
 Prototype entry: https://www.figma.com/proto/rROD8ctH9UfPGAMrRrOzHe/Karbon-Design-system?node-id=25923-12863
 12 frames, 43 interactions recorded before latest navigation change; Present mode unverified, two inherited destinations unresolved. Older history views and tabs are superseded but not deleted. Dashboard reference 25940:23143. Production specimens use clones of this reference; original unchanged. Two-mode conversation composition visually inspected on 2026-12-19; 320 context clipping corrected and rechecked at 1×. Docked dashboard internal responsive layout is shared with Shell and remains an implementation QA item. Existing master components unchanged.
 
 Automation four-panel composition visually inspected after refinement, at 400 × 1002 each. No shared master changes or publish.
+
+Results panel updated: existing two application cards have a single verdict Tag and separate execution sentence; expanded reason/criteria/score. Result panel and new specimen board visually inspected on 2026-12-19; links and interaction behavior not wired or verified.
